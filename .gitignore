@@ -1,8 +1,10 @@
 build/*
+build-*/
 /bin
 /out
 /.vscode
 /.vs
+/.idea
 /*.zip
 external/slang/windows-x64/release/slang-stdlib.bin
 /external/dx12-agility-sdk
@@ -16,4 +18,7 @@ __pycache__/
 # Generated shaders+weights from SlangPyTraining.
 samples/SlangpyTraining/trained_shaders.cfg
 samples/SlangpyTraining/weights.json
+
+# Generated local demo weights.
+assets/data/toon.ns.bin
 

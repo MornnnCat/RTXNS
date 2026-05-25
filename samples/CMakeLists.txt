@@ -8,6 +8,7 @@
 # license agreement from NVIDIA CORPORATION is strictly prohibited.
 
 add_subdirectory(SimpleInferencing)
+add_subdirectory(NeuralBRDFDemo)
 add_subdirectory(ShaderTraining)
 add_subdirectory(SimpleTraining)
 add_subdirectory(SlangpyTraining)
